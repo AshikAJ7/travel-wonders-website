@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Travel Wonders</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Travel Wonders</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Register Your Interest</h2>
+            <p>Fill out this form to book your spot or to get more information about our travel packages.</p>
+
+            <form id="registrationForm">
+                <p>
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </p>
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone">
+                </p>
+                <p>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                </p>
+                <p>
+                    <label for="destination">Choose a Destination:</label>
+                    <select id="destination" name="destination">
+                        <option value="">--Please choose an option--</option>
+                        <option value="paris">Paris, France</option>
+                        <option value="rome">Rome, Italy</option>
+                        <option value="kyoto">Kyoto, Japan</option>
+                    </select>
+                </p>
+                <p>
+                    <label>Your Budget (in Rupees):</label>
+                    <input type="radio" id="budget_low" name="budget" value="40000-80000">
+                    <label for="budget_low">₹40,000 - ₹80,000</label><br>
+                
+                    <input type="radio" id="budget_mid" name="budget" value="80001-200000">
+                    <label for="budget_mid">₹80,001 - ₹2,00,000</label><br>
+                    
+                    <input type="radio" id="budget_high" name="budget" value="200001+">
+                    <label for="budget_high">₹2,00,001+</label>
+                </p>
+                <p>
+                    <label for="travelers">Number of Travelers:</label>
+                    <input type="number" id="travelers" name="travelers" min="1" max="10" value="1">
+                </p>
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms and conditions</label>
+                </p>
+                <p>
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Reset Form</button>
+                </p>
+            </form>
+        </section>
+
+        <a href="index.html"> &larr; Back to Home</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Travel Wonders. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
